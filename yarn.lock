@@ -2579,11 +2579,11 @@ __metadata:
   linkType: hard
 
 "cronstrue@npm:^3.9.0":
-  version: 3.9.0
-  resolution: "cronstrue@npm:3.9.0"
+  version: 3.61.0
+  resolution: "cronstrue@npm:3.61.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10c0/391ae21c28846ed5c17562f0a8b3ff696f7f34cb6222601281e58dd27e468b5a54a07cfe4f3d89f5d07453015057e6e02db1cb802276754a6de43eb4ba45b128
+  checksum: 10c0/5ca452318f8ea202742954799fdc84d89ad9e42d853cc7d28f477c471dbaa5471326f2bb9c36a2812f239b243630c09248c84e0c3acf35dac862340860039ad7
   languageName: node
   linkType: hard
 
